@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Proyek Arduino — Reyhan</title>
+  <link rel="stylesheet" href="STYLE-CSS/arduino.css" />
+  <link rel="stylesheet" href="STYLE-CSS/homepage.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">REYHAN<span> DEV</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home Page</a></li>
+      <li class="dropdown">
+        <a href="#">Proyek ▾</a>
+        <ul class="dropdown-content">
+          <li><a href="TGS PORTO VIDIO.html">Web Biodata</a></li>
+          <li><a href="BIODATA MOJOKERTO.html">Web Biodata MJK</a></li>
+          <li><a href="TUGAS FORM.html">Web Form</a></li>
+          <li><a href="board.html">Berpikir Komputasional</a></li>
+          <li><a href="arduino.html">Proyek Arduino</a></li>
+          <li><a href="perulangan.html">Perulangan</a></li>
+        </ul>
+      </li>
+      <li><a href="https://wa.me/6285791944150" target="_blank">Kontak</a></li>
+    </ul>
+  </nav>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="wrap">
+      <div class="brand">
+        <h1>Arduino Projects — Reyhan</h1>
+        <p class="subtitle">Simulasi Wokwi • Penjelasan • Kode & Wiring</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="wrap content">
+
+    <!-- INTRO -->
+    <section class="intro card">
+      <h2>Apa ini?</h2>
+      <p>
+        Halaman ini mendokumentasikan proyek-proyek Arduino yang pernah saya buat dan uji di <strong>Wokwi (wokwi.com)</strong>. 
+        Setiap proyek berisi penjelasan singkat, wiring, kode, dan area untuk embed simulasi Wokwi.
+      </p>
+    </section>
+
+    <!-- ===== PROJECT 1 ===== -->
+    <section id="proj-led-blink" class="card project">
+      <header class="project-header">
+        <h3>1. LED — Menyala & Mati (Blink / ON-OFF)</h3>
+        <p class="muted">Proyek dasar: 1 LED dikontrol untuk menyala dan mati.</p>
+      </header>
+
+      <div class="project-grid">
+        <div class="project-left">
+          <h4>Penjelasan singkat</h4>
+          <p>Kode ini digunakan untuk mensimulasikan sistem lampu lalu lintas (traffic light) menggunakan tiga LED — merah, kuning, dan hijau — yang masing-masing terhubung ke pin digital 5, 6, dan 7 pada Arduino.</p>
+
+          <h5>Wiring</h5>
+          <ul>
+            <li>Pin 5 → LED Merah, Pin 6 → LED Kuning, Pin 7 → LED Hijau (semua sebagai OUTPUT).</li>
+          </ul>
+
+          <h5>Kode contoh</h5>
+          <pre><code>
+// --- Inisialisasi pin LED ---
+int merah = 5;
+int kuning = 6;
+int hijau = 7;
+
+void setup() {
+  pinMode(merah, OUTPUT);
+  pinMode(kuning, OUTPUT);
+  pinMode(hijau, OUTPUT);
+}
+
+void loop() {
+  digitalWrite(merah, HIGH);
+  digitalWrite(kuning, LOW);
+  digitalWrite(hijau, LOW);
+  delay(5000);
+
+  digitalWrite(merah, LOW);
+  digitalWrite(kuning, HIGH);
+  digitalWrite(hijau, LOW);
+  delay(2000);
+
+  digitalWrite(merah, LOW);
+  digitalWrite(kuning, LOW);
+  digitalWrite(hijau, HIGH);
+  delay(5000);
+}
+          </code></pre>
+
+          <h5>Expected Behavior</h5>
+          <ul>
+            <li>LED merah menyala 5 detik, kuning 2 detik, hijau 5 detik.</li>
+            <li>Urutan berulang terus seperti lampu lalu lintas.</li>
+          </ul>
+        </div>
+
+        <div class="project-right">
+          <h4>Simulasi Wokwi</h4>
+          <div class="embed-wrap">
+            <img src="ASSET_ARDUINO/ARDUINO 1.png" alt="Simulasi Wokwi LED" />
+            <div class="embed-hint">https://wokwi.com/projects/445211965626415105</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECT 2 ===== -->
+    <section id="proj-6led" class="card project">
+      <header class="project-header">
+        <h3>2. 6 LED — Simulasi Lampu Lalu Lintas 2 Jalur</h3>
+        <p class="muted">Menggunakan 6 LED untuk dua jalur dengan urutan nyala bergantian.</p>
+      </header>
+
+      <div class="project-grid">
+        <div class="project-left">
+          <h4>Penjelasan singkat</h4>
+          <p>Proyek ini mensimulasikan sistem lampu lalu lintas dua jalur. Jalur 1 dan Jalur 2 bergantian menyala hijau → kuning → merah.</p>
+
+          <h5>Kode Program</h5>
+          <pre><code>
+// 🚦 Simulasi Lampu Lalu Lintas 2 Jalur
+
+int ledMerah1=12, ledKuning1=11, ledHijau1=10;
+int ledMerah2=5, ledKuning2=6, ledHijau2=7;
+
+void setup() {
+  pinMode(ledMerah1, OUTPUT);
+  pinMode(ledKuning1, OUTPUT);
+  pinMode(ledHijau1, OUTPUT);
+  pinMode(ledMerah2, OUTPUT);
+  pinMode(ledKuning2, OUTPUT);
+  pinMode(ledHijau2, OUTPUT);
+}
+
+void loop() {
+  digitalWrite(ledHijau1, HIGH);
+  digitalWrite(ledMerah2, HIGH);
+  delay(5000);
+
+  digitalWrite(ledHijau1, LOW);
+  digitalWrite(ledKuning1, HIGH);
+  delay(2000);
+
+  digitalWrite(ledKuning1, LOW);
+  digitalWrite(ledMerah1, HIGH);
+  digitalWrite(ledMerah2, LOW);
+  digitalWrite(ledHijau2, HIGH);
+  delay(5000);
+
+  digitalWrite(ledHijau2, LOW);
+  digitalWrite(ledKuning2, HIGH);
+  delay(2000);
+}
+          </code></pre>
+        </div>
+
+        <div class="project-right">
+          <h4>Simulasi Wokwi</h4>
+          <div class="embed-wrap">
+            <img src="ASSET_ARDUINO/ARDUINO 2.png" alt="Simulasi Wokwi LED" />
+            <div class="embed-hint">https://wokwi.com/projects/442214177245556737</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECT 3 ===== -->
+    <section id="proj-dht" class="card project">
+      <header class="project-header">
+        <h3>3. DHT22 + OLED + 3 LED (Pembacaan Suhu & Kelembapan)</h3>
+        <p class="muted">Sensor DHT22 membaca suhu & kelembapan, ditampilkan di OLED, dan LED bergantian menyala.</p>
+      </header>
+
+      <div class="project-grid">
+        <div class="project-left">
+          <h4>Penjelasan singkat</h4>
+          <p>Menggunakan DHT22 untuk membaca suhu dan kelembapan, hasilnya tampil di OLED dan LED indikator menyala bergantian.</p>
+
+          <h5>Kode Program</h5>
+          <pre><code>
+#include <DHT.h>
+#include <Wire.h>
+#include <Adafruit_GFX.h>
+#include <Adafruit_SSD1306.h>
+
+#define DHTPIN 7
+#define DHTTYPE DHT22
+#define LED_RED 2
+#define LED_YELLOW 3
+#define LED_GREEN 4
+#define SCREEN_WIDTH 128
+#define SCREEN_HEIGHT 64
+
+Adafruit_SSD1306 display(SCREEN_WIDTH, SCREEN_HEIGHT, &Wire, -1);
+DHT dht(DHTPIN, DHTTYPE);
+
+void setup() {
+  Serial.begin(9600);
+  dht.begin();
+  pinMode(LED_RED, OUTPUT);
+  pinMode(LED_YELLOW, OUTPUT);
+  pinMode(LED_GREEN, OUTPUT);
+  display.begin(SSD1306_SWITCHCAPVCC, 0x3C);
+  display.clearDisplay();
+  display.setTextColor(SSD1306_WHITE);
+  display.setTextSize(1);
+  display.setCursor(0,0);
+  display.println("DHT22 + OLED OK!");
+  display.display();
+  delay(2000);
+}
+
+void loop() {
+  digitalWrite(LED_RED, HIGH); delay(500); digitalWrite(LED_RED, LOW);
+  digitalWrite(LED_YELLOW, HIGH); delay(500); digitalWrite(LED_YELLOW, LOW);
+  digitalWrite(LED_GREEN, HIGH); delay(500); digitalWrite(LED_GREEN, LOW);
+
+  float h = dht.readHumidity();
+  float t = dht.readTemperature();
+  if (isnan(h) || isnan(t)) return;
+
+  display.clearDisplay();
+  display.setTextSize(2);
+  display.setCursor(0,0);
+  display.print("Hum:"); display.print(h,1); display.println("%");
+  display.setCursor(0,30);
+  display.print("Tmp:"); display.print(t,1); display.println("C");
+  display.display();
+  delay(1000);
+}
+          </code></pre>
+        </div>
+
+        <div class="project-right">
+          <h4>Simulasi Wokwi</h4>
+          <div class="embed-wrap">
+            <img src="ASSET_ARDUINO/ARDUINO 3.png" alt="Simulasi Wokwi LED" />
+            <div class="embed-hint">https://wokwi.com/projects/442141512996540417</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2025 Reyhan — Arduino Projects. Dibuat dengan ❤️ dan Wokwi.</p>
+    </div>
+  </footer>
+</body>
+</html>

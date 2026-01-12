@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pengenalan Lengkap HTML dan CSS</title>
+  <link rel="stylesheet" href="STYLE-CSS/htmlcss.css" />
+  <link rel="stylesheet" href="STYLE-CSS/homepage.css" />
+</head>
+<body>
+     <nav class="navbar">
+      <div class="logo">REYHAN<span> DEV</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home Page</a></li>
+        <li class="dropdown">
+          <a href="#">Proyek ▾</a>
+          <ul class="dropdown-content">
+            <li><a href="TGS PORTO VIDIO.html">Web Biodata</a></li>
+            <li><a href="BIODATA MOJOKERTO.html">Web Biodata MJK</a></li>
+            <li><a href="TUGAS FORM.html">Web Form</a></li>
+            <li><a href="board.html">Berpikir Komputasional</a></li>
+            <li><a href="arduino.html">Proyek Arduino</a></li>
+            <li><a href="perulangan.html">Perulangan</a></li>
+          </ul>
+        </li>
+        <li><a href="https://wa.me/6285791944150" target="_blank">Kontak</a></li>
+      </ul>
+    </nav>
+  <header>
+    <h1>Belajar HTML & CSS</h1>
+    <p class="subtitle">Panduan Lengkap Membuat Website dari Dasar</p>
+    <nav>
+      <a href="#html">HTML</a>
+      <a href="#struktur">Struktur HTML</a>
+      <a href="#css">CSS</a>
+      <a href="#cara-css">Cara Menggunakan CSS</a>
+      <a href="#kesimpulan">Kesimpulan</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- BAGIAN HTML -->
+    <section id="html">
+      <h2>💡 Apa Itu HTML?</h2>
+      <p><strong>HTML (HyperText Markup Language)</strong> adalah bahasa yang digunakan untuk <b>membuat struktur dan isi halaman web</b>. Semua halaman web di internet dibuat menggunakan HTML. HTML tidak termasuk bahasa pemrograman, melainkan bahasa markup (penanda) yang memberi tahu browser bagaimana menampilkan konten.</p>
+
+      <p>HTML terdiri dari <em>elemen-elemen</em> yang disebut <b>tag</b>. Tag biasanya terdiri dari pasangan tag pembuka dan penutup, misalnya:</p>
+
+      <pre><code>&lt;p&gt;Ini adalah paragraf teks.&lt;/p&gt;</code></pre>
+
+      <p>Tag pembuka <code>&lt;p&gt;</code> memberitahu browser untuk memulai paragraf, dan tag penutup <code>&lt;/p&gt;</code> menandakan akhir paragraf.</p>
+    </section>
+
+    <!-- STRUKTUR HTML -->
+    <section id="struktur">
+      <h2>📦 Struktur Dasar HTML</h2>
+      <p>Sebuah dokumen HTML umumnya memiliki struktur dasar seperti berikut:</p>
+      <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="id"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+  &lt;title&gt;Judul Halaman&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Halo Dunia!&lt;/h1&gt;
+  &lt;p&gt;Selamat datang di halaman web pertamaku.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+
+      <table>
+        <tr><th>Bagian</th><th>Fungsi</th></tr>
+        <tr><td><code>&lt;!DOCTYPE html&gt;</code></td><td>Memberi tahu browser bahwa dokumen ini menggunakan HTML5.</td></tr>
+        <tr><td><code>&lt;html&gt;</code></td><td>Tag utama yang membungkus seluruh isi halaman web.</td></tr>
+        <tr><td><code>&lt;head&gt;</code></td><td>Berisi informasi tentang web seperti judul, link CSS, deskripsi, dan meta data.</td></tr>
+        <tr><td><code>&lt;body&gt;</code></td><td>Berisi konten yang terlihat oleh pengguna.</td></tr>
+      </table>
+    </section>
+
+    <!-- CSS -->
+    <section id="css">
+      <h2>🎨 Apa Itu CSS?</h2>
+      <p><strong>CSS (Cascading Style Sheets)</strong> adalah bahasa yang digunakan untuk <b>mengatur tampilan atau gaya</b> dari elemen HTML. CSS membuat halaman web terlihat indah, rapi, dan mudah dibaca.</p>
+
+      <p>Tanpa CSS, halaman web hanya akan berisi teks dan gambar polos. CSS bisa mengatur warna, ukuran huruf, jarak antar elemen, tata letak, hingga animasi.</p>
+
+      <h3>Contoh CSS sederhana:</h3>
+      <pre><code>body {
+  background-color: #f0f8ff;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: blue;
+}
+
+p {
+  color: gray;
+}</code></pre>
+
+      <p>Contoh di atas akan membuat halaman memiliki latar belakang biru muda, teks menggunakan font Arial, dan judul berwarna biru.</p>
+    </section>
+
+    <!-- CARA MENGGUNAKAN CSS -->
+    <section id="cara-css">
+      <h2>🧩 Cara Menghubungkan CSS dengan HTML</h2>
+      <p>Ada tiga cara untuk menambahkan CSS ke dalam HTML:</p>
+      <ol>
+        <li><strong>Inline CSS</strong> – ditulis langsung dalam tag HTML</li>
+        <pre><code>&lt;p style="color:red;"&gt;Teks merah&lt;/p&gt;</code></pre>
+
+        <li><strong>Internal CSS</strong> – ditulis di dalam tag &lt;style&gt; pada bagian &lt;head&gt;</li>
+        <pre><code>&lt;style&gt;
+p { color: green; }
+&lt;/style&gt;</code></pre>
+
+        <li><strong>Eksternal CSS</strong> – ditulis di file terpisah (.css) dan dihubungkan ke HTML</li>
+        <pre><code>&lt;link rel="stylesheet" href="style.css"&gt;</code></pre>
+      </ol>
+
+      <p>Pada praktik nyata, cara ketiga (eksternal CSS) paling sering digunakan karena lebih rapi dan mudah dikelola.</p>
+    </section>
+
+    <!-- KESIMPULAN -->
+    <section id="kesimpulan">
+      <h2>📘 Kesimpulan</h2>
+      <p>HTML dan CSS adalah dua komponen utama dalam pembuatan website:</p>
+      <ul>
+        <li><b>HTML</b> membangun struktur dan isi halaman (judul, teks, gambar, link, dll).</li>
+        <li><b>CSS</b> mengatur tampilan dan gaya halaman agar menarik dan mudah digunakan.</li>
+      </ul>
+
+      <p>Keduanya bekerja sama: HTML memberi bentuk, CSS memberi keindahan. Setelah menguasai HTML dan CSS, langkah berikutnya adalah belajar <b>JavaScript</b> untuk menambah interaktivitas.</p>
+
+      <table>
+        <tr><th>Aspek</th><th>HTML</th><th>CSS</th></tr>
+        <tr><td>Fungsi</td><td>Membuat struktur web</td><td>Mengatur tampilan web</td></tr>
+        <tr><td>Bentuk</td><td>Tag seperti &lt;p&gt;, &lt;img&gt;, &lt;h1&gt;</td><td>Aturan seperti color, font-size, margin</td></tr>
+        <tr><td>Ekstensi</td><td>.html</td><td>.css</td></tr>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Website ini dibuat untuk pembelajaran dasar HTML dan CSS © 2025 | Disusun oleh <b>Rafi Andika</b></p>
+  </footer>
+</body>
+</html>

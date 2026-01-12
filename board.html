@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio SBC & SBCtrl — Reyhan</title>
+  <link rel="stylesheet" href="STYLE-CSS/board.css">
+</head>
+<body>
+  <nav class="navbar">
+      <div class="logo">REYHAN<span> DEV</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home Page</a></li>
+        <li class="dropdown">
+          <a href="#">Proyek ▾</a>
+          <ul class="dropdown-content">
+            <li><a href="TGS PORTO VIDIO.html">Web Biodata</a></li>
+            <li><a href="BIODATA MOJOKERTO.html">Web Biodata MJK</a></li>
+            <li><a href="TUGAS FORM.html">Web Form</a></li>
+            <li><a href="board.html">Berpikir Komputasional</a></li>
+            <li><a href="arduino.html">Proyek Arduino</a></li>
+            <li><a href="perulangan.html">Perulangan</a></li>
+          </ul>
+        </li>
+        <li><a href="https://wa.me/6285791944150" target="_blank">Kontak</a></li>
+      </ul>
+    </nav>
+
+  <header class="site-header">
+    <h1>Portofolio SBC & SBCtrl</h1>
+    <p class="subtitle">Materi Berpikir Komputasional & Eksplorasi Single Board Controller</p>
+  </header>
+
+  <nav class="site-nav">
+    <a href="#bagian0">Berpikir komputasional</a>
+    <a href="#bagian1">Perbandingan SBC & SBCtrl</a>
+    <a href="#bagian2">Eksplorasi SBCtrl (Arduino / ESP32)</a>
+    <a href="#bagian3">Proyek Mini / Simulasi</a>
+    <a href="#bagian4">Refleksi Individu</a>
+  </nav>
+
+  <div class="wrap">
+
+    <!-- Bagian 0 -->
+    <section id="bagian0" class="card">
+      <h2>Bagian 0: Berpikir Secara Komputasional</h2>
+      <div class="content-grid">
+        <div class="text">
+          <p>Berpikir komputasional adalah kemampuan untuk memecahkan masalah secara sistematis menggunakan prinsip dasar komputasi. Ini melibatkan:</p>
+          <ul>
+            <li><strong>Decomposition:</strong> Memecah masalah kompleks menjadi bagian lebih kecil.</li>
+            <li><strong>Pattern Recognition:</strong> Mengidentifikasi pola yang berulang.</li>
+            <li><strong>Abstraction:</strong> Menyaring informasi penting dan mengabaikan hal yang tidak relevan.</li>
+            <li><strong>Algorithm Design:</strong> Membuat langkah-langkah sistematis untuk menyelesaikan masalah.</li>
+          </ul>
+        </div>
+        <div class="image">
+          <img src="ASSET_BOARD/KOMPUTASIONAL.png" alt="Berpikir Komputasional">
+        </div>
+      </div>
+    </section>
+
+    <!-- Bagian 1 -->
+    <section id="bagian1" class="card">
+      <h2>Bagian 1: Presentasi Perbandingan SBC & SBCtrl</h2>
+      <div class="content-grid">
+        <div class="text">
+          <h3>Definisi</h3>
+          <ul>
+            <li><strong>SBC (Single Board Computer):</strong> Komputer lengkap di satu papan, bisa menjalankan OS → contoh: Raspberry Pi, BeagleBone, ODROID.</li>
+            <li><strong>SBCtrl (Single Board Controller):</strong> Papan mikrokontroler untuk kontrol perangkat → contoh: Arduino Uno, ESP32, STM32.</li>
+          </ul>
+
+          <h3>Perbandingan</h3>
+          <table>
+            <tr>
+              <th>Aspek</th>
+              <th>SBC</th>
+              <th>SBCtrl</th>
+            </tr>
+            <tr>
+              <td>Arsitektur</td>
+              <td>CPU, RAM, Penyimpanan, GPIO</td>
+              <td>Mikrokontroler/SoC, GPIO, ADC/DAC</td>
+            </tr>
+            <tr>
+              <td>Sistem Operasi</td>
+              <td>OS lengkap (Linux/Windows)</td>
+              <td>Firmware/sketch</td>
+            </tr>
+            <tr>
+              <td>Aplikasi</td>
+              <td>Komputasi kompleks, server, media center</td>
+              <td>Kontrol perangkat, IoT sederhana, sensor</td>
+            </tr>
+          </table>
+        </div>
+        <div class="image">
+          <img src="ASSET_BOARD/SBC.png" alt="Perbandingan SBC & SBCtrl">
+        </div>
+      </div>
+    </section>
+
+    <!-- Bagian 2 -->
+    <section id="bagian2" class="card">
+      <h2>Bagian 2: Eksplorasi SBCtrl (Arduino / ESP32)</h2>
+      <div class="content-grid">
+        <div class="text">
+          <h3>Arsitektur Utama SBCtrl</h3>
+          <ul>
+            <li><strong>Mikrokontroler/SoC:</strong> Contoh: ATmega328 pada Arduino, ESP32 dual-core.</li>
+            <li><strong>Pin Input/Output:</strong> GPIO, PWM, ADC, DAC.</li>
+            <li><strong>Komunikasi:</strong> UART, SPI, I2C, Bluetooth/WiFi (ESP32).</li>
+            <li><strong>Power Supply:</strong> USB, adaptor, baterai.</li>
+            <li><strong>Clock / Crystal Oscillator</strong></li>
+          </ul>
+
+          <h3>Komponen Penunjang</h3>
+          <table>
+            <tr>
+              <th>Komponen</th>
+              <th>Fungsi</th>
+              <th>Contoh</th>
+            </tr>
+            <tr>
+              <td>Breadboard</td>
+              <td>Media prototyping</td>
+              <td>-</td>
+            </tr>
+            <tr>
+              <td>Kabel jumper</td>
+              <td>Penghubung antar komponen</td>
+              <td>-</td>
+            </tr>
+            <tr>
+              <td>Power Supply / Adaptor</td>
+              <td>Sumber daya</td>
+              <td>-</td>
+            </tr>
+            <tr>
+              <td>Shield / Modul tambahan</td>
+              <td>Menambah fungsi (WiFi, motor driver, relay)</td>
+              <td>ESP8266, L298N</td>
+            </tr>
+          </table>
+
+          <h3>Input & Output Device</h3>
+          <ul>
+            <li><strong>Input:</strong> Sensor, tombol, potensiometer.</li>
+            <li><strong>Output:</strong> LED, buzzer, motor DC, servo, layar LCD/OLED.</li>
+            <li><strong>Sensor Tambahan:</strong> DHT11/22, HC-SR04, LDR, sensor gas, dsb.</li>
+          </ul>
+        </div>
+        <div class="image">
+          <img src="ASSET_BOARD/ARSITEKTUR AR.png" alt="Arduino & ESP32">
+        </div>
+      </div>
+    </section>
+
+    <!-- Bagian 3 (diubah jadi pembahasan kode Arduino) -->
+    <section id="bagian3" class="card">
+      <h2>Bagian 3: Proyek Mini — Sistem Lampu Lalu Lintas Arduino</h2>
+      <div class="content-grid">
+        <div class="text">
+          <h3>Penjelasan</h3>
+          <p>
+            Proyek ini menggunakan <strong>Arduino Uno</strong> untuk mengontrol dua set lampu lalu lintas (masing-masing terdiri dari lampu merah, kuning, dan hijau).
+            Tujuannya adalah membuat sistem pergantian lampu yang teratur antara dua jalur seperti di persimpangan jalan nyata.
+          </p>
+
+          <p>
+            Program bekerja dengan fungsi <code>digitalWrite()</code> dan <code>delay()</code>. 
+            Pada Siklus 1, jalur 1 hijau dan jalur 2 merah selama 5 detik, lalu kuning 2 detik. 
+            Selanjutnya jalur berganti (Siklus 2): jalur 2 hijau 5 detik, kuning 2 detik, dan kembali ke awal.
+          </p>
+
+          <h3>Simulasi Video</h3>
+          <p>Berikut video simulasi sederhana yang memperlihatkan pergantian lampu lalu lintas sesuai program Arduino:</p>
+          <video controls width="100%" poster="images/arduino-traffic-led.png">
+            <source src="ASSET_BOARD/VIDIOPRYK.mp4" type="video/mp4">
+            Browser Anda tidak mendukung pemutaran video.
+          </video>
+
+          <h3>Tabel Urutan Lampu</h3>
+          <table>
+            <tr>
+              <th>Siklus</th>
+              <th>Jalur 1</th>
+              <th>Jalur 2</th>
+              <th>Durasi</th>
+              <th>Keterangan</th>
+            </tr>
+            <tr>
+              <td>1</td>
+              <td>Hijau</td>
+              <td>Merah</td>
+              <td>5 detik</td>
+              <td>Jalur 1 jalan, jalur 2 berhenti</td>
+            </tr>
+            <tr>
+              <td>1 (lanjutan)</td>
+              <td>Kuning</td>
+              <td>Merah</td>
+              <td>2 detik</td>
+              <td>Persiapan berhenti</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>Merah</td>
+              <td>Hijau</td>
+              <td>5 detik</td>
+              <td>Jalur 2 jalan, jalur 1 berhenti</td>
+            </tr>
+            <tr>
+              <td>2 (lanjutan)</td>
+              <td>Merah</td>
+              <td>Kuning</td>
+              <td>2 detik</td>
+              <td>Persiapan berhenti, siap ke siklus 1</td>
+            </tr>
+          </table>
+
+          <h3>Kode Program</h3>
+          <pre><code>
+// Lampu Merah 1
+int merah1 = 2;
+int hijau1 = 3;
+int kuning1 = 4;
+
+// Lampu Merah 2
+int merah2 = 5;
+int hijau2 = 6;
+int kuning2 = 7;
+
+void setup() {
+  pinMode(merah1, OUTPUT);
+  pinMode(hijau1, OUTPUT);
+  pinMode(kuning1, OUTPUT);
+  pinMode(merah2, OUTPUT);
+  pinMode(hijau2, OUTPUT);
+  pinMode(kuning2, OUTPUT);
+}
+
+void loop() {
+  // ============================
+  // SIKLUS 1: Lampu 1 hijau, Lampu 2 merah
+  // ============================
+  digitalWrite(hijau1, HIGH);
+  digitalWrite(merah2, HIGH);
+  delay(5000); // waktu hijau (5 detik)
+  
+  // Lampu kuning lampu 1
+  digitalWrite(hijau1, LOW);
+  digitalWrite(kuning1, HIGH);
+  delay(2000); // waktu kuning (2 detik)
+  digitalWrite(kuning1, LOW);
+  
+  // ============================
+  // SIKLUS 2: Lampu 1 merah, Lampu 2 hijau
+  // ============================
+  digitalWrite(merah1, HIGH);
+  digitalWrite(merah2, LOW);
+  digitalWrite(hijau2, HIGH);
+  delay(5000); // waktu hijau (5 detik)
+
+  // Lampu kuning lampu 2
+  digitalWrite(hijau2, LOW);
+  digitalWrite(kuning2, HIGH);
+  delay(2000); // waktu kuning (2 detik)
+  digitalWrite(kuning2, LOW);
+  
+  // Matikan merah 1 agar bisa berganti ke hijau lagi
+  digitalWrite(merah1, LOW);
+}
+          </code></pre>
+
+        </div>
+
+        <div class="image">
+          <img src="ASSET_BOARD/CODELMPU.jpg" alt="Simulasi Lampu Lalu Lintas Arduino">
+        </div>
+      </div>
+    </section>
+
+    <!-- Bagian 4 -->
+    <section id="bagian4" class="card">
+      <h2>Bagian 4: Refleksi Individu</h2>
+      <p>Selama mempelajari SBCtrl, saya jadi lebih paham cara kerja mikrokontroler dan hubungannya dengan sensor serta aktuator. Proyek mini lampu lalu lintas membuat saya melihat langsung logika pemrograman diterapkan ke perangkat nyata. Saya juga belajar membedakan peran SBC dan SBCtrl, serta kapan sebaiknya menggunakan masing-masing. Jika membuat proyek IoT, saya akan memilih SBCtrl karena lebih mudah mengontrol perangkat secara langsung. Pengalaman ini membuat saya lebih percaya diri dalam merancang eksperimen elektronik sederhana. Saya merasa berpikir komputasional sangat membantu menyelesaikan masalah dengan lebih terstruktur.</p>
+    </section>
+
+  </div>
+
+  <footer class="site-footer">
+    <p>Portofolio Edukasi SBC & SBCtrl &copy; 2025 Reyhan</p>
+  </footer>
+</body>
+</html>

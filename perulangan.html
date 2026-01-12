@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Belajar Percabangan & Perulangan Arduino</title>
+  <link rel="stylesheet" href="STYLE-CSS/perulangan.css">
+  <link rel="stylesheet" href="STYLE-CSS/homepage.css">
+</head>
+<body>
+  <nav class="navbar">
+      <div class="logo">REYHAN<span> DEV</span></div>
+      <ul class="nav-links">
+        <li><a href="homepage.html">Home Page</a></li>
+        <li class="dropdown">
+          <a href="#">Proyek ▾</a>
+          <ul class="dropdown-content">
+            <li><a href="TGS PORTO VIDIO.html">Web Biodata</a></li>
+            <li><a href="BIODATA MOJOKERTO.html">Web Biodata MJK</a></li>
+            <li><a href="TUGAS FORM.html">Web Form</a></li>
+            <li><a href="board.html">Berpikir Komputasional</a></li>
+            <li><a href="arduino.html">Proyek Arduino</a></li>
+            <li><a href="perulangan.html">Perulangan</a></li>
+          </ul>
+        </li>
+        <li><a href="https://wa.me/6285791944150" target="_blank">Kontak</a></li>
+      </ul>
+    </nav>
+  <header class="site-header">
+    <h1>Belajar Percabangan & Perulangan Arduino</h1>
+    <p class="subtitle">Materi Dasar Teori dan Proyek Praktik</p>
+  </header>
+
+  <nav class="site-nav">
+    <a href="#percabangan">Percabangan (If)</a>
+    <a href="#perulangan">Perulangan (Looping)</a>
+    <a href="#proyek1">Proyek 1</a>
+    <a href="#proyek2">Proyek 2</a>
+    <a href="#proyek3">Proyek 3</a>
+    <a href="#proyek4">Proyek 4</a>
+  </nav>
+
+  <div class="wrap">
+
+    <!-- Bagian Percabangan -->
+    <section id="percabangan" class="card">
+      <h2>Percabangan (If)</h2>
+      <p>Percabangan adalah struktur kontrol yang memungkinkan program membuat keputusan berdasarkan suatu kondisi:</p>
+      <ul>
+        <li><strong>if (kondisi)</strong> → Jika kondisi benar (true), kode dijalankan.</li>
+        <li><strong>if (kondisi) else</strong> → Jika kondisi salah, blok else dijalankan.</li>
+        <li><strong>if (...) else if (...) else</strong> → Mengecek beberapa kondisi secara berurutan.</li>
+      </ul>
+    </section>
+
+    <!-- Bagian Perulangan -->
+    <section id="perulangan" class="card">
+      <h2>Perulangan (Looping)</h2>
+      <p>Perulangan memungkinkan blok kode dijalankan berulang kali:</p>
+      <ul>
+        <li><strong>for</strong> → Digunakan saat jumlah iterasi diketahui.</li>
+        <li><strong>while</strong> → Dijalan terus selama kondisi bernilai true; kondisi dicek sebelum blok kode.</li>
+        <li><strong>do-while</strong> → Blok kode dijalankan minimal sekali; kondisi dicek setelah eksekusi.</li>
+      </ul>
+    </section>
+
+    <!-- Proyek 1 -->
+    <section id="proyek1" class="card">
+      <h2>Proyek 1: Lampu Lalu Lintas 3 LED</h2>
+      <pre>
+int merah = 5;
+int kuning = 6;
+int hijau = 7;
+
+void setup() {
+  pinMode(merah, OUTPUT);
+  pinMode(kuning, OUTPUT);
+  pinMode(hijau, OUTPUT);
+}
+
+void loop() {
+  digitalWrite(merah, HIGH); digitalWrite(kuning, LOW); digitalWrite(hijau, LOW); delay(5000);
+  digitalWrite(merah, LOW); digitalWrite(kuning, HIGH); digitalWrite(hijau, LOW); delay(2000);
+  digitalWrite(merah, LOW); digitalWrite(kuning, LOW); digitalWrite(hijau, HIGH); delay(5000);
+}
+      </pre>
+      <div class="image">
+        <img src="ASSET_PERULANGAN/PERULANGAN 1 .png" alt="Masukkan gambar proyek 1 di sini">
+      </div>
+    </section>
+
+    <!-- Proyek 2 -->
+    <section id="proyek2" class="card">
+      <h2>Proyek 2: LED Berkedip 5x dengan Delay 3 Detik</h2>
+      <pre>
+const int ledPin = 9;
+
+void setup() {
+  pinMode(ledPin, OUTPUT);
+  Serial.begin(9600);
+}
+
+void loop() {
+  Serial.println("Memulai Berkedip 5x...");
+  for (int i = 0; i < 5; i++) {
+    digitalWrite(ledPin, HIGH);
+    delay(200);
+    digitalWrite(ledPin, LOW);
+    delay(200);
+    Serial.print("Kedipan ke-"); Serial.println(i + 1);
+  }
+  Serial.println("Selesai Berkedip. Menunggu 3 detik...");
+  delay(3000);
+}
+      </pre>
+      <div class="image">
+        <img src="ASSET_PERULANGAN/PERULANGAN 2.png" alt="Masukkan gambar proyek 2 di sini">
+      </div>
+    </section>
+
+    <!-- Proyek 3 -->
+    <section id="proyek3" class="card">
+      <h2>Proyek 3: Hitung Mundur & Kedipan LED</h2>
+      <pre>
+const int ledPin = 9;
+
+void setup() {
+  pinMode(ledPin, OUTPUT);
+  Serial.begin(9600);
+}
+
+void loop() {
+  int hitungan = 5;
+  while(hitungan > 0){
+    Serial.println(hitungan);
+    hitungan--;
+    delay(500);
+  }
+  for(int i=0;i<3;i++){
+    digitalWrite(ledPin,HIGH);
+    delay(200);
+    digitalWrite(ledPin,LOW);
+    delay(200);
+  }
+  Serial.println("-- PELUNCURAN!!! --");
+  delay(3000);
+}
+      </pre>
+      <div class="image">
+        <img src="ASSET_PERULANGAN/PERULANGAN 3.png" alt="Masukkan gambar proyek 3 di sini">
+      </div>
+    </section>
+
+    <!-- Proyek 4 -->
+    <section id="proyek4" class="card">
+      <h2>Proyek 4: Demonstrasi do-while & Serial Input</h2>
+      <pre>
+const int ledPin = 9;
+
+void setup() {
+  pinMode(ledPin, OUTPUT);
+  Serial.begin(9600);
+  Serial.println("Ketik apapun di Serial Monitor dan tekan Send.");
+}
+
+void loop() {
+  do {
+    digitalWrite(ledPin,HIGH); delay(200);
+    digitalWrite(ledPin,LOW); delay(200);
+    Serial.println("Menunggu input...");
+  } while(Serial.available() == 0);
+
+  String data = Serial.readString();
+  Serial.print("Input diterima: "); Serial.println(data);
+  while(true); // berhenti agar tidak mengulang
+}
+      </pre>
+      <div class="image">
+        <img src="ASSET_PERULANGAN/PERULANGAN 4.png" alt="Masukkan gambar proyek 4 di sini">
+      </div>
+    </section>
+
+    <!-- Evaluasi Mandiri -->
+    <section id="evaluasi" class="card">
+      <h2>Evaluasi Mandiri</h2>
+      <ol>
+        <li>Perbedaan while dan do-while: while mengecek kondisi sebelum blok dijalankan, do-while dijalankan minimal sekali. Gunakan do-while jika ingin kode tetap jalan minimal sekali.</li>
+        <li>Untuk LED berkedip 10 kali, ubah <code>i &lt; 5</code> menjadi <code>i &lt; 10</code> pada loop for.</li>
+        <li>Sintaks cek nilai antara 50–100: <code>if (nilai &gt; 50 &amp;&amp; nilai &lt; 100) { }</code></li>
+      </ol>
+    </section>
+
+  </div>
+
+  <footer class="site-footer">
+    <p>Portofolio Arduino &copy; 2025 Reyhan</p>
+  </footer>
+</body>
+</html>

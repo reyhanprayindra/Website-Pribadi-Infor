@@ -1,0 +1,177 @@
+/* ===== Global Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== Body & Fonts ===== */
+body {
+  font-family: "Poppins", sans-serif;
+  background: #0f172a; /* dark background */
+  color: #e2e8f0; /* light text */
+  line-height: 1.7;
+}
+
+/* ===== Layout ===== */
+.wrap {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* ===== Header ===== */
+.site-header {
+  background: linear-gradient(135deg, #1e3a8a, #3b82f6); /* biru gelap ke biru terang */
+  color: white;
+  padding: 50px 20px;
+  text-align: center;
+  border-bottom-left-radius: 25px;
+  border-bottom-right-radius: 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.site-header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.site-header .subtitle {
+  font-size: 1rem;
+  opacity: 0.8;
+}
+
+/* ===== Card Section ===== */
+.card {
+  background: #1e293b; /* dark card */
+  border-radius: 16px;
+  padding: 25px;
+  margin: 30px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  background: #273449;
+}
+
+/* ===== Titles ===== */
+h2, h3, h4, h5 {
+  color: #3b82f6; /* bright blue */
+  margin-bottom: 10px;
+}
+
+/* ===== Muted Text ===== */
+.muted {
+  color: #94a3b8; /* soft gray-blue */
+  font-size: 0.9rem;
+}
+
+/* ===== Project Grid ===== */
+.project-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.project-left {
+  flex: 2;
+  min-width: 300px;
+}
+
+.project-right {
+  flex: 1;
+  min-width: 250px;
+  background: #111827; /* dark side panel */
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+  color: #e2e8f0;
+}
+
+/* ===== Image (Simulasi Wokwi) ===== */
+.embed-wrap {
+  position: relative;
+  overflow: hidden;
+}
+
+.embed-wrap img {
+  width: 100%;
+  max-width: 350px;
+  border-radius: 12px;
+  border: 2px solid #3b82f6;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease;
+}
+
+.embed-wrap img:hover {
+  transform: scale(1.03);
+}
+
+/* Link hint di bawah gambar */
+.embed-hint {
+  margin-top: 10px;
+  font-size: 0.85rem;
+  color: #3b82f6;
+  word-break: break-all;
+}
+
+/* ===== Code Blocks ===== */
+pre {
+  background: #111827; /* dark code block */
+  border-left: 4px solid #3b82f6;
+  padding: 15px;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 10px 0 20px 0;
+  color: #e2e8f0;
+}
+
+code {
+  font-family: "Source Code Pro", monospace;
+  color: #e2e8f0;
+  font-size: 0.9rem;
+}
+
+/* ===== Lists ===== */
+ul {
+  margin-left: 20px;
+  margin-bottom: 15px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+/* ===== Footer ===== */
+.site-footer {
+  background: #1e3a8a; /* dark blue footer */
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 50px;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+
+.site-footer p {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .project-grid {
+    flex-direction: column;
+  }
+
+  .site-header h1 {
+    font-size: 1.6rem;
+  }
+
+  .embed-wrap img {
+    max-width: 100%;
+  }
+}

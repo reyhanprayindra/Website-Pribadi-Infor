@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Form Pendaftaran Kegiatan</title>
+  <style>
+    /* ===== Global Reset ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #121212; /* hitam gelap */
+      color: #fff;
+    }
+
+    /* ===== Navbar ===== */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #0d1b2a; /* biru gelap */
+      padding: 15px 30px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+    }
+
+    .navbar .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: #00bfff; /* biru terang */
+    }
+
+    .navbar .logo span {
+      color: #1e90ff; /* biru medium */
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links li {
+      position: relative;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #ffffff;
+      font-weight: 500;
+      padding: 8px 12px;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+      background-color: #00bfff; /* biru terang */
+      color: #121212;
+      border-radius: 5px;
+    }
+
+    /* ===== Dropdown ===== */
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      background-color: #0d1b2a; /* biru gelap */
+      min-width: 200px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.5);
+      border-radius: 5px;
+      z-index: 1001; /* lebih tinggi supaya muncul di atas konten */
+    }
+
+    .dropdown-content li {
+      display: block;
+    }
+
+    .dropdown-content a {
+      display: block;
+      padding: 10px 15px;
+      color: #fff;
+    }
+
+    .dropdown-content a:hover {
+      background-color: #1e90ff; /* biru medium */
+      color: #121212;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    /* ===== Form Section ===== */
+    .form-container {
+      max-width: 700px;
+      margin: 50px auto;
+      padding: 30px;
+      background-color: #1a1a1a;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+    }
+
+    .form-container h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #00bfff;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    td {
+      padding: 10px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="date"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 8px 10px;
+      border-radius: 5px;
+      border: none;
+      outline: none;
+      background-color: #0d1b2a;
+      color: #fff;
+    }
+
+    select {
+      appearance: none;
+      -webkit-appearance: none;
+      -moz-appearance: none;
+    }
+
+    .radio-group label,
+    .checkbox-group label {
+      margin-right: 15px;
+    }
+
+    button {
+      padding: 10px 20px;
+      margin: 5px;
+      border: none;
+      border-radius: 5px;
+      background-color: #00bfff;
+      color: #121212;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #1e90ff;
+    }
+
+    .center {
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== Navbar ===== -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">REYHAN<span> DEV</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home Page</a></li>
+        <li class="dropdown">
+          <a href="#">Proyek ▾</a>
+          <ul class="dropdown-content">
+            <li><a href="TGS PORTO VIDIO.html">Web Biodata</a></li>
+            <li><a href="BIODATA MOJOKERTO.html">Web Biodata MJK</a></li>
+            <li><a href="TUGAS FORM.html">Web Form</a></li>
+            <li><a href="board.html">Berpikir Komputasional</a></li>
+            <li><a href="arduino.html">Proyek Arduino</a></li>
+            <li><a href="perulangan.html">Perulangan</a></li>
+          </ul>
+        </li>
+        <li><a href="https://wa.me/6285791944150" target="_blank">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ====== FORM SECTION ====== -->
+  <div class="form-container">
+    <h1>📝 Form Pendaftaran Kegiatan</h1>
+    <form action="#" method="post">
+      <table>
+        <tr>
+          <td><label for="name">👤 Nama Lengkap:</label></td>
+          <td><input type="text" id="name" name="name" required></td>
+        </tr>
+        <tr>
+          <td><label for="email">📧 Email:</label></td>
+          <td><input type="email" id="email" name="email" required></td>
+        </tr>
+        <tr>
+          <td><label for="phone">📞 Nomor Telepon:</label></td>
+          <td><input type="tel" id="phone" name="phone" required></td>
+        </tr>
+        <tr>
+          <td><label for="dob">🎂 Tanggal Lahir:</label></td>
+          <td><input type="date" id="dob" name="dob" required></td>
+        </tr>
+        <tr>
+          <td><label>👫 Jenis Kelamin:</label></td>
+          <td class="radio-group">
+            <label><input type="radio" name="gender" value="male" required> Laki-laki</label>
+            <label><input type="radio" name="gender" value="female"> Perempuan</label>
+          </td>
+        </tr>
+        <tr>
+          <td><label>🎯 Minat:</label></td>
+          <td class="checkbox-group">
+            <label><input type="checkbox" name="interests" value="programming"> Programming</label>
+            <label><input type="checkbox" name="interests" value="networking"> Networking</label>
+            <label><input type="checkbox" name="interests" value="design"> Design</label>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="event">📌 Pilih Kegiatan:</label></td>
+          <td>
+            <select id="event" name="event" required>
+              <option value="">-- Pilih Salah Satu --</option>
+              <option value="workshop">Workshop</option>
+              <option value="seminar">Seminar</option>
+              <option value="competition">Competition</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="message">🗒️ Pesan:</label></td>
+          <td><textarea id="message" name="message" rows="4"></textarea></td>
+        </tr>
+        <tr>
+          <td colspan="2" class="center">
+            <button type="submit">Kirim</button>
+            <button type="reset">Reset</button>
+          </td>
+        </tr>
+      </table>
+    </form>
+  </div>
+
+</body>
+</html>

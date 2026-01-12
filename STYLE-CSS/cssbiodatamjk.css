@@ -1,0 +1,156 @@
+/* ===== Global ===== */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #0a0a0a;
+  color: #e0e0e0;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #101010;
+  padding: 15px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0, 0, 255, 0.2);
+}
+
+.logo {
+  color: #1e90ff;
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #e0e0e0;
+  padding: 8px 12px;
+  transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #1e90ff;
+  background: rgba(30, 144, 255, 0.1);
+  border-radius: 6px;
+}
+
+/* Dropdown */
+.dropdown {
+  position: relative;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background: #111;
+  min-width: 150px;
+  border-radius: 6px;
+  box-shadow: 0 4px 10px rgba(0, 0, 255, 0.15);
+}
+
+.dropdown-content li {
+  list-style: none;
+}
+
+.dropdown-content a {
+  display: block;
+  padding: 10px;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* ===== Jumbotron ===== */
+.jumbotron {
+  height: 70vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(10, 10, 10, 0.9)),
+    url("https://source.unsplash.com/1600x900/?technology,city") center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.jumbotron-content h1 {
+  font-size: 2.5rem;
+  color: #1e90ff;
+}
+
+.jumbotron-content p {
+  margin: 10px 0 20px;
+  font-weight: 300;
+}
+
+.btn-jumbo {
+  background: #1e90ff;
+  color: #fff;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.btn-jumbo:hover {
+  background: #007bff;
+  box-shadow: 0 0 10px #1e90ff;
+}
+
+/* ===== Content ===== */
+header {
+  text-align: center;
+  padding: 40px 0 10px;
+}
+
+h1, h2, h3 {
+  color: #1e90ff;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+.card {
+  background: #111;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px 0;
+  box-shadow: 0 2px 10px rgba(0, 0, 255, 0.15);
+}
+
+.org-img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+a {
+  color: #1e90ff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #0f0f0f;
+  color: #ccc;
+  border-top: 1px solid rgba(30, 144, 255, 0.2);
+}
